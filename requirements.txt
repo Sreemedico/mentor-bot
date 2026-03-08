@@ -1,0 +1,12 @@
+﻿gspread
+oauth2client
+python-telegram-bot==20.3
+google-genai
+pypdf
+python-dotenv
+qdrant-client
+apscheduler
+httpx<0.28.0
+httpcore<0.18.0
+fpdf2
+Pillow
